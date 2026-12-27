@@ -1,0 +1,8 @@
+{
+  "name": "Skyblade Legends ",
+  "description": "An anime platform fighter inspired by Brawlhalla featuring weapon drops, signature attacks, gravity cancels, chase dodges, and four cel-shaded warriors.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
